@@ -1,0 +1,85 @@
+{
+  "account_id": "bens-electric-solutions",
+  "company_name": "Ben's Electric Solutions",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "08:00",
+    "end": "18:00",
+    "timezone": "America/Edmonton"
+  },
+  "office_address": "17119 Sundown Road SE, Calgary, Alberta, P2X3D4",
+  "services_supported": [
+    "Service calls",
+    "Outlet replacements",
+    "Aluminum wiring mitigation",
+    "EV charger installation",
+    "Hot tub electrical hookups",
+    "Panel changes",
+    "Fixture replacements",
+    "Troubleshooting",
+    "Renovations",
+    "New custom homes",
+    "Tenant infill",
+    "Tenant improvements",
+    "Small jobs",
+    "Electrical maintenance"
+  ],
+  "services_not_supported": [
+    "Gemstone lights",
+    "Full hot tub installation (plumbing and gas)"
+  ],
+  "emergency_definition": [
+    "Pump failure for gas station property managers",
+    "Emergency calls from regular property managers and general contractors"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "Ben (owner)",
+    "fallback_contacts": [
+      "Greg (operations manager - starting soon)"
+    ],
+    "action": "forward call immediately to Ben's personal cell"
+  },
+  "non_emergency_routing_rules": {
+    "action": "take message, book appointment for site visit or service call",
+    "after_hours_action": "defer to next business day - customers can leave a message or request callback"
+  },
+  "call_transfer_rules": {
+    "whitelist_numbers": [
+      "personal cell phone for family/wife"
+    ],
+    "screening_enabled": true,
+    "transfer_on_request": "AI asks purpose of call, then transfers to Ben if requested - can be configured for preferred customers to bypass screening"
+  },
+  "integration_constraints": [
+    "Jobber integration pending - not yet live",
+    "No direct booking confirmation - AI suggests times but does not confirm appointments"
+  ],
+  "crm_system": "Jobber",
+  "accounting_system": "QuickBooks",
+  "after_hours_flow_summary": "After hours, Clara answers all calls, gathers customer information and job details, and sends notifications via email and text to Ben. Emergency calls from known property managers/contractors are forwarded immediately to Ben. Non-emergency calls are scheduled for next business day. AI does not confirm appointments after hours - it collects preferred dates/times and presents them to Ben for decision.",
+  "office_hours_flow_summary": "During business hours, Clara answers all incoming calls, handles inquiries about services, books service appointments, answers technical electrical questions, and routes qualified leads to the dashboard. AI can handle multiple calls simultaneously, qualifies jobs, and escalates to Ben or team members as needed. Customers can request to speak directly with Ben and will be transferred after brief qualification.",
+  "upsell_targets": [
+    "Club membership (priority scheduling, discounts on services, annual safety checks)",
+    "EV charger installations",
+    "LED lighting upgrades"
+  ],
+  "plan_details": {
+    "plan_name": "Starter",
+    "price_usd_per_month": 249,
+    "minutes_included": 500,
+    "contract_months": 3
+  },
+  "questions_or_unknowns": [
+    "Specific business hours for Saturday/Sunday",
+    "Exact list of emergency contacts for property managers",
+    "Preferred numbers that should always bypass screening",
+    "Whether Greg will take over as primary contact for AI notifications"
+  ],
+  "notes": "Ben has been in electrical trade for 30 years, running his own business for 8 years. Currently has 3 company vans, 2 subcontractors, 3 journeymen, and is hiring an apprentice. Adding operations manager (Greg) to help with estimating and office work. Previously tried virtual assistant (live person in Toronto) but didn't utilize effectively. Tried other phone system where team had different numbers that looked like spam - poor experience. Uses Jobber for CRM. Very impressed with AI demo, particularly technical question answering capability. Will test system before going live."
+}
